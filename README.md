@@ -98,8 +98,10 @@ Issue (formulário) -> PR do manifesto -> checks automáticos
 ```
 
 Detalhes em [docs/processo-ee.md](docs/processo-ee.md),
-[docs/revisao-collection-community.md](docs/revisao-collection-community.md) e
-[docs/lifecycle.md](docs/lifecycle.md).
+[docs/revisao-collection-community.md](docs/revisao-collection-community.md),
+[docs/lifecycle.md](docs/lifecycle.md) e
+[docs/integracao-portal-api.md](docs/integracao-portal-api.md) — este último
+mostra como um portal abre a solicitação via API, sem mudar o processo.
 
 ### Como pedir uma EE nova
 
