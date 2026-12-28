@@ -1,0 +1,12 @@
+# Collections community aprovadas para uso em EEs.
+# Aprovação vale para versão + uso + dono + validade. Versão nova exige nova revisão.
+collections:
+  - name: community.general
+    version: "10.3.0"
+    dono_interno: nome.sobrenome
+    area: exemplo
+    uso: "módulos de sistema operacional em servidores Linux"
+    maior_privilegio: escrita-producao
+    aprovado_em: "2026-12-28"
+    valido_ate: "2027-06-28"
+    issue_aprovacao: "#1"

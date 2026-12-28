@@ -1,0 +1,6 @@
+# Ajuste para o time real da área de plataforma.
+# Quem pede não aprova o próprio pedido: estes caminhos exigem revisão da plataforma.
+/execution-environments/ @sua-org/time-plataforma
+/catalogo/ @sua-org/time-plataforma
+/.github/ @sua-org/time-plataforma
+/docs/ @sua-org/time-plataforma

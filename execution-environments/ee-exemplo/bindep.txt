@@ -1,0 +1,2 @@
+# Dependências de sistema
+openssh-clients [platform:rpm]

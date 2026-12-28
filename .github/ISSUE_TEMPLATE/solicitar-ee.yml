@@ -1,0 +1,91 @@
+name: Solicitar Execution Environment
+description: Pedido de EE nova ou alteração de EE existente
+title: "[EE] "
+labels: ["ee", "triagem"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Preencha todos os campos. Pedido sem dono interno ou sem justificativa volta para triagem.
+  - type: input
+    id: nome-ee
+    attributes:
+      label: Nome da EE
+      description: Padrão ee-<dominio>-<finalidade>, em minúsculas e com hífen
+      placeholder: ee-rede-cisco
+    validations:
+      required: true
+  - type: input
+    id: area-dona
+    attributes:
+      label: Área dona
+      placeholder: Redes / Infraestrutura / Segurança
+    validations:
+      required: true
+  - type: input
+    id: dono-interno
+    attributes:
+      label: Dono interno responsável
+      description: Pessoa que responde pela EE e pela renovação das aprovações
+      placeholder: nome.sobrenome
+    validations:
+      required: true
+  - type: textarea
+    id: finalidade
+    attributes:
+      label: Finalidade
+      description: Qual automação vai rodar, contra quais alvos e com que frequência
+    validations:
+      required: true
+  - type: dropdown
+    id: privilegio
+    attributes:
+      label: Nível de credencial que vai rodar
+      description: Define o rigor da revisão
+      options:
+        - Somente leitura
+        - Escrita em homologação
+        - Escrita em produção
+        - Credencial privilegiada / administrativa
+    validations:
+      required: true
+  - type: textarea
+    id: collections
+    attributes:
+      label: Collections necessárias (nome e versão exata)
+      description: Uma por linha. Marque quais são community.
+      placeholder: |
+        cisco.ios == 9.1.0 (certified)
+        community.general == 10.3.0 (community)
+    validations:
+      required: true
+  - type: textarea
+    id: justificativa-community
+    attributes:
+      label: Justificativa para collection community
+      description: Por que certified/validated não resolve? Se não houver community, escreva "não se aplica".
+    validations:
+      required: true
+  - type: textarea
+    id: dependencias
+    attributes:
+      label: Dependências Python e de sistema
+      description: Pacotes com versão fixada, se houver
+  - type: dropdown
+    id: urgencia
+    attributes:
+      label: Urgência
+      options:
+        - Normal (segue SLA de revisão)
+        - Alta (justificar no campo abaixo)
+    validations:
+      required: true
+  - type: checkboxes
+    id: ciencia
+    attributes:
+      label: Ciência
+      options:
+        - label: Sou o dono interno desta EE e respondo pela renovação das aprovações
+          required: true
+        - label: Entendo que versão nova de collection community exige nova revisão
+          required: true

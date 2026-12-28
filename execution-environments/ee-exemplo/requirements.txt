@@ -1,0 +1,2 @@
+# Dependências Python com versão fixada
+jmespath==1.0.1

@@ -1,0 +1,15 @@
+---
+version: 3
+
+images:
+  base_image:
+    # Imagem base oficial, versão fixada. Ajuste para a base aprovada no seu Hub/registry.
+    name: registry.redhat.io/ansible-automation-platform-27/ee-minimal-rhel9:2.7
+
+dependencies:
+  galaxy: requirements.yml
+  python: requirements.txt
+  system: bindep.txt
+
+options:
+  package_manager_path: /usr/bin/microdnf

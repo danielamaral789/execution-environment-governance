@@ -1,0 +1,10 @@
+---
+# Versões exatas, sempre. Sem latest, sem faixa aberta.
+# Fonte: Automation Hub interno (nunca Galaxy direto no build).
+collections:
+  - name: ansible.posix
+    version: "2.0.0"
+    type: galaxy
+  - name: community.general
+    version: "10.3.0"
+    type: galaxy

@@ -1,0 +1,63 @@
+name: Solicitar aprovação de collection community
+description: Revisão de collection da comunidade antes de entrar em qualquer EE
+title: "[collection] "
+labels: ["collection-community", "revisao-seguranca"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        A aprovação vale para **uma versão específica**, para **um uso específico**,
+        com **dono interno** e **prazo de revalidação**. Versão nova = revisão nova.
+  - type: input
+    id: collection
+    attributes:
+      label: Collection (namespace.nome)
+      placeholder: community.general
+    validations:
+      required: true
+  - type: input
+    id: versao
+    attributes:
+      label: Versão exata solicitada
+      placeholder: 10.3.0
+    validations:
+      required: true
+  - type: input
+    id: dono-interno
+    attributes:
+      label: Dono interno responsável
+    validations:
+      required: true
+  - type: textarea
+    id: uso
+    attributes:
+      label: Uso pretendido
+      description: Quais módulos/plugins serão usados, contra quais alvos, com qual credencial
+    validations:
+      required: true
+  - type: textarea
+    id: alternativa
+    attributes:
+      label: Por que certified/validated não resolve?
+    validations:
+      required: true
+  - type: dropdown
+    id: privilegio
+    attributes:
+      label: Maior privilégio envolvido
+      options:
+        - Somente leitura
+        - Escrita em homologação
+        - Escrita em produção
+        - Credencial privilegiada / administrativa
+    validations:
+      required: true
+  - type: checkboxes
+    id: ciencia
+    attributes:
+      label: Ciência
+      options:
+        - label: Entendo que a aprovação expira e precisa ser renovada
+          required: true
+        - label: Entendo que update de versão volta para revisão (diff)
+          required: true
