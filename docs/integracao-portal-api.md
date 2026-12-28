@@ -122,6 +122,7 @@ Normal (segue SLA de revisão)
 
 - [X] Sou o dono interno desta EE e respondo pela renovação das aprovações
 - [X] Entendo que versão nova de collection community exige nova revisão
+- [X] Aceito a política de atualização da EE (promoção automática de patch/minor seguro após prazo de teste sem objeção; major exige aceite formal)
 
 ---
 
