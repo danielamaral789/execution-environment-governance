@@ -58,6 +58,14 @@ See [CONTRIBUTING.md](CONTRIBUTING.md).
 
 Apache License 2.0. See [LICENSE](LICENSE).
 
+## Trademarks
+
+Red Hat, Ansible and Red Hat Ansible Automation Platform are trademarks or
+registered trademarks of Red Hat, Inc. in the United States and other countries.
+This is an independent community project. It is not affiliated with, sponsored
+by, or endorsed by Red Hat. Product names are used only descriptively, to
+identify the platform this reference model is designed to work with.
+
 ---
 
 ## Português
@@ -106,3 +114,12 @@ Se precisar de collection community ainda não aprovada, abra antes o formulári
 ### Licença
 
 Apache License 2.0. Veja [LICENSE](LICENSE).
+
+### Marcas
+
+Red Hat, Ansible e Red Hat Ansible Automation Platform são marcas ou marcas
+registradas da Red Hat, Inc. nos Estados Unidos e em outros países. Este é um
+projeto independente da comunidade, sem afiliação, patrocínio ou endosso da
+Red Hat. Os nomes de produtos são usados apenas de forma descritiva, para
+identificar a plataforma com a qual este modelo de referência foi desenhado
+para trabalhar.
