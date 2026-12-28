@@ -1,4 +1,4 @@
-# AAP Execution Environment Governance
+# Execution Environment Governance
 
 **EN** · [PT-BR](#português)
 

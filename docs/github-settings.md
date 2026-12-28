@@ -2,7 +2,7 @@
 
 ## Nome
 
-`aap-execution-environment-governance`
+`execution-environment-governance`
 
 ## Descrição (About)
 
